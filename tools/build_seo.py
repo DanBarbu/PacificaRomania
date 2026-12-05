@@ -116,6 +116,7 @@ ESSAY_IMG = {
     "the-wall-that-learned-to-travel": "the-wall-that-learned-to-travel.jpg",
     "the-horse-that-crosses-over": "kuda-kepang-caiuti.jpg",
     "the-boat-that-sings": "sarawak-sape-visit.jpg",
+    "the-golden-chersonese": "perak-tepak-sirih.png",
 }
 
 
