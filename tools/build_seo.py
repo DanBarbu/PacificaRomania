@@ -117,6 +117,7 @@ ESSAY_IMG = {
     "the-horse-that-crosses-over": "kuda-kepang-caiuti.jpg",
     "the-boat-that-sings": "sarawak-sape-visit.jpg",
     "the-golden-chersonese": "perak-tepak-sirih.png",
+    "the-horns-of-the-datu": "batak-horn-ancestors.jpg",
 }
 
 
