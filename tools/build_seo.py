@@ -118,6 +118,7 @@ ESSAY_IMG = {
     "the-boat-that-sings": "sarawak-sape-visit.jpg",
     "the-golden-chersonese": "perak-tepak-sirih.png",
     "the-horns-of-the-datu": "batak-horn-ancestors.jpg",
+    "the-bearer-of-the-face": "bearer-five-views.jpg",
 }
 
 
